@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="490" height="218" preserveAspectRatio="xMinYMin meet" viewBox="0 0 490 218" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="490" height="218"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-218)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="6" y="27" width="145" height="172" rx="8" ry="8" style="stroke: rgb(86%,89%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,94%,91%); fill-rule: evenodd;"/>
+			<rect x="339" y="27" width="145" height="172" rx="8" ry="8" style="stroke: rgb(86%,89%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,94%,91%); fill-rule: evenodd;"/>
+			<text x="47.294" y="177" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,354) scale(1,-1)">ESP32-C3</text>
+			<text x="384.544" y="177" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,354) scale(1,-1)">VL53L0X</text>
+			<text x="117.431" y="146" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,292) scale(1,-1)">3V3</text>
+			<text x="353" y="146" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,292) scale(1,-1)">VIN / VCC*</text>
+			<path d="M 151,149 L 339,149 Z" style="stroke: rgb(71%,23%,19%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="151" cy="149" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,23%,19%); fill-rule: evenodd;"/>
+			<circle cx="339" cy="149" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,23%,19%); fill-rule: evenodd;"/>
+			<text x="235.07625" y="155" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,310) scale(1,-1)">3.3 V</text>
+			<text x="112.55799999999999" y="112" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,224) scale(1,-1)">GND</text>
+			<text x="353" y="112" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,224) scale(1,-1)">GND</text>
+			<path d="M 151,115 L 339,115 Z" style="stroke: rgb(20%,26%,23%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="151" cy="115" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,26%,23%); fill-rule: evenodd;"/>
+			<circle cx="339" cy="115" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,26%,23%); fill-rule: evenodd;"/>
+			<text x="231.76975" y="121" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,242) scale(1,-1)">ground</text>
+			<text x="103.37299999999999" y="78" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,156) scale(1,-1)">GPIO4</text>
+			<text x="353" y="78" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,156) scale(1,-1)">SDA</text>
+			<path d="M 151,81 L 339,81 Z" style="stroke: rgb(19%,43%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="151" cy="81" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,43%,65%); fill-rule: evenodd;"/>
+			<circle cx="339" cy="81" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,43%,65%); fill-rule: evenodd;"/>
+			<text x="228.935" y="87" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,174) scale(1,-1)">I2C data</text>
+			<text x="103.37299999999999" y="44" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,88) scale(1,-1)">GPIO5</text>
+			<text x="353" y="44" style="font-family: Helvetica; font-size: 11px;fill: rgb(14%,20%,18%); stroke:none;" transform="translate(0,88) scale(1,-1)">SCL</text>
+			<path d="M 151,47 L 339,47 Z" style="stroke: rgb(47%,60%,25%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="151" cy="47" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,60%,25%); fill-rule: evenodd;"/>
+			<circle cx="339" cy="47" r="2.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,60%,25%); fill-rule: evenodd;"/>
+			<text x="227.524" y="53" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,106) scale(1,-1)">clock I2C</text>
+			<text x="145.5826" y="9" style="font-family: Helvetica; font-size: 8.3px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,18) scale(1,-1)">* Use the breakout supply input compatible with 3.3 V.</text>
+		</g>
+	</g>
+</svg>

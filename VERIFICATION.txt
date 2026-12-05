@@ -1,0 +1,25 @@
+MAL 9000 / 5.8.1 - VERIFICATION STATUS
+
+Italian: MAL = Misura Altezza Lievito
+English: MAL = Monitoring Active Leavening
+
+Passed: launcher self-tests with Windows PowerShell 5.1 and PowerShell 7;
+C# helper compilation; private-address and subnet fixtures; monitor response
+recognition; cancellation/disposal fixtures. GUI previews rendered in both
+languages with simulated data. No real network discovery was performed.
+
+Passed: embedded gzip matches each HTML source; interface/demo JavaScript
+syntax; analysis/storage function comparisons; archive structure compatibility;
+rebuild helpers. Earlier dashboard browser tests covered states, commands,
+responsive layout, animation and reduced-motion behavior.
+
+Passed: chat-ID helper mocked requests in Italian/English; no token printed.
+PDF manuals rendered and visually checked (10 pages each).
+Public files audited against private credential values; no real credentials,
+personal paths or real session exports included.
+
+Not verified: ESP32-C3 compile/link, final flash/RAM sizes, physical sensor
+behavior, archive restoration on the board, live Telegram, and discovery of
+the physical device on the user's LAN. Run Arduino IDE Verify before upload,
+then test on the device. Preserve existing partitions and never format for
+an update. There are no precompiled firmware binaries in this release.

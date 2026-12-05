@@ -1,0 +1,33 @@
+# Configurazioni e dati locali
+**/secrets.h
+.env
+.env.*
+!.env.example
+private/
+local/
+exports/
+backups/
+lievito-diagnostica*.json
+storico*.json
+stato*.json
+diagnostica*.json
+*.dat
+*.bak
+*.v56
+*.v57
+*.v58
+# File di compilazione
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.log
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

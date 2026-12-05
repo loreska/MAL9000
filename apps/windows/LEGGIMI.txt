@@ -1,0 +1,43 @@
+MAL 9000 - AVVIATORE WINDOWS
+
+1. Estrai tutta la cartella dallo ZIP, mantenendo SearchCore.cs, lang e assets.
+2. Collega il PC alla rete Wi-Fi / LAN del monitor e accendi MAL 9000.
+3. Fai doppio clic su Avvia_MAL9000.cmd per l'italiano o Launch_MAL9000.cmd
+   per l'inglese. Usa la rete del monitor nel menu, poi premi CERCA SULLA RETE.
+4. Attendi il risultato, selezionalo e premi APRI DASHBOARD. Puoi anche copiare
+   l'indirizzo e aprirlo nel browser del telefono collegato alla stessa rete.
+
+L'applicazione usa Windows PowerShell 5.1, incluso normalmente in Windows
+10/11, e le librerie .NET di Windows. Le prove automatiche sono passate con
+Windows PowerShell 5.1 e PowerShell 7. Non occorrono password Wi-Fi o token.
+Non viene salvato un elenco di IP o dispositivi. La ricerca si ripete a richiesta.
+
+Se Windows blocca lo script scaricato, chiudi l'avviatore, apri le Proprieta'
+dello ZIP e usa Annulla blocco, se presente, prima di estrarlo di nuovo.
+Il comando di avvio usa RemoteSigned solo per il processo e non modifica
+le impostazioni permanenti. Su un PC gestito le regole aziendali possono
+impedire l'esecuzione: in quel caso usa IP da monitor seriale o router.
+
+L'avviatore verifica /stato sulla porta HTTP 80 e riconosce le risposte
+del monitor. E' compatibile con le versioni 5.7, 5.8 e MAL 9000 5.8.1.
+Lavora solo su IPv4 privati (192.168.x.x, 10.x.x.x, 172.16-31.x.x).
+Sulle reti fino a /24 cerca nella sottorete corrente, con massimo 254 IP.
+Sulle reti piu' ampie limita la ricerca alla porzione /24 vicina al PC e lo
+indica nella finestra. Non e' un servizio mDNS e non assegna un IP fisso.
+
+Se non trova la scheda, verifica rete scelta, scheda accesa, eventuale VPN,
+isolamento della rete ospiti e raggiungibilita' del monitor. Riprova dopo
+qualche secondo; su reti grandi o separate usa l'IP dal router/monitor seriale.
+La ricerca non richiede un aggiornamento del firmware.
+
+Per un collegamento sul desktop crea un collegamento ad Avvia_MAL9000.cmd.
+Nelle proprieta' del collegamento puoi scegliere assets/MAL9000.ico come icona.
+
+Prove per sviluppatori (senza scansione reale):
+  powershell -NoProfile -File Trova_MAL9000.ps1 -SelfTest
+Anteprima dimostrativa, senza ricerca e senza apertura di un dispositivo:
+  powershell -NoProfile -STA -File Trova_MAL9000.ps1 -Demo -Language it
+
+Sono stati verificati compilazione dell'helper C#, generazione delle sottoreti,
+riconoscimento delle risposte JSON e rendering dimostrativo nelle due lingue.
+La ricerca di un ESP32 fisico sulla rete dell'utente resta da provare.

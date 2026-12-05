@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="490" height="267" preserveAspectRatio="xMinYMin meet" viewBox="0 0 490 267" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="490" height="267"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-267)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="170" y="29" width="145" height="182" rx="10" ry="10" style="stroke: rgb(47%,14%,11%); stroke-linecap: butt; stroke-width: 2; fill: none; fill-rule: evenodd;"/>
+			<rect x="172" y="31" width="141" height="72" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,78%,65%); fill-rule: evenodd;"/>
+			<path d="M 172,104 L 313,104 Z" style="stroke: rgb(52%,35%,21%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="156" y="227" width="173" height="9" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,14%,11%); fill-rule: evenodd;"/>
+			<rect x="222" y="214" width="40" height="13" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(52%,35%,21%); fill-rule: evenodd;"/>
+			<polygon points="242 214, 207 105, 277 105" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,89%); fill-rule: evenodd;"/>
+			<path d="M 242,214 L 242,105 Z" style="stroke: rgb(47%,14%,11%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<path d="M 117,29 L 390,29 Z" style="stroke: rgb(86%,89%,86%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 3;"/>
+			<path d="M 117,104 L 390,104 Z" style="stroke: rgb(86%,89%,86%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 3;"/>
+			<path d="M 117,214 L 390,214 Z" style="stroke: rgb(86%,89%,86%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 3;"/>
+			<path d="M 136,104 L 136,214 Z" style="stroke: rgb(37%,43%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="136 104, 133 110, 139 110" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<polygon points="136 214, 133 208, 139 208" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<text x="121.89" y="159.0" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,318) scale(1,-1)">d</text>
+			<path d="M 343,29 L 343,104 Z" style="stroke: rgb(37%,43%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="343 29, 340 35, 346 35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<polygon points="343 104, 340 98, 346 98" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<text x="351" y="66.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,133) scale(1,-1)">h</text>
+			<path d="M 389,29 L 389,214 Z" style="stroke: rgb(37%,43%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="389 29, 386 35, 392 35" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<polygon points="389 214, 386 208, 392 208" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(37%,43%,40%); fill-rule: evenodd;"/>
+			<text x="397" y="121.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,243) scale(1,-1)">B</text>
+			<text x="144.2" y="249" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(47%,14%,11%); stroke:none;" transform="translate(0,498) scale(1,-1)">Supporto rigido, sensore rivolto in basso</text>
+			<text x="195" y="59" style="font-family: Helvetica; font-size: 11px;fill: rgb(52%,35%,21%); stroke:none;" transform="translate(0,118) scale(1,-1)">lievito</text>
+			<text x="163.976" y="9" style="font-family: Helvetica; font-size: 8px;fill: rgb(37%,43%,40%); stroke:none;" transform="translate(0,18) scale(1,-1)">Sezione schematica - proporzioni illustrative</text>
+		</g>
+	</g>
+</svg>
